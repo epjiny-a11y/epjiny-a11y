@@ -1,6 +1,8 @@
 <div align="center">
 
-# Hi, I'm jin
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hi,%20I'm%20jin&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Smart%20Maintenance%20%C2%B7%20Data%20Analysis&descSize=18&descAlignY=60&animation=fadeIn)
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=600&size=20&duration=3000&pause=1000&color=2C5364&center=true&vCenter=true&width=500&lines=%EC%A0%9C%EC%A1%B0+%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A1%9C+%EC%84%A4%EB%B9%84+%EC%83%81%ED%83%9C%EB%A5%BC+%EC%9D%BD%EC%8A%B5%EB%8B%88%EB%8B%A4;Python+%C2%B7+NumPy+%C2%B7+pandas;%EC%84%BC%EC%84%9C+%EB%8D%B0%EC%9D%B4%ED%84%B0+%EC%9D%B4%EC%83%81+%ED%83%90%EC%A7%80)](https://git.io/typing-svg)
 
 **제조 데이터로 설비 상태를 읽는 법을 배우고 있습니다.**
 스마트 유지보수(Smart Maintenance) 과정에서 Python 기초부터 센서 데이터 분석까지 기록 중입니다.
